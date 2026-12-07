@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Curry Karigari® — The Art of Premium Non-Veg Curries | Opening Soon</title>
+  <meta name="description" content="Curry Karigari — The Art of Premium Non-Veg Curries. An upcoming luxury dining experience celebrating slow-simmered copper handi curries and charcoal-fired craft. Opening Soon." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Cinematic Preloader Curtain (Plays once per session) -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader-inner">
+      <div class="preloader-crest">
+        <img src="Curry Karigari Premium Logo.png" alt="Curry Karigari Gold Crest" />
+      </div>
+      <div class="preloader-line"><span></span></div>
+      <p class="preloader-tagline">THE ART OF PREMIUM NON-VEG CURRIES</p>
+    </div>
+  </div>
+
+  <!-- Floating Luxury Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo" aria-label="Curry Karigari Home">
+        <img src="Curry Karigari Premium Logo white.png" alt="Curry Karigari" />
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="philosophy.html" class="nav-link">Philosophy</a>
+        <a href="tasting.html" class="nav-link">Tasting Preview</a>
+        <a href="experience.html" class="nav-link">Experience</a>
+        <a href="reserve.html" class="nav-link">First Table</a>
+      </nav>
+
+      <div class="nav-actions">
+        <span class="status-pill">
+          <span class="pulse-dot"></span>
+          Opening Soon
+        </span>
+        <a href="reserve.html" class="btn btn-gold-outline">Join VIP List</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Fullscreen Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer-inner">
+      <img src="Curry Karigari Premium Logo white.png" alt="Curry Karigari" class="mobile-logo" />
+      <nav class="mobile-links">
+        <a href="index.html" class="mobile-link">Home</a>
+        <a href="philosophy.html" class="mobile-link">Philosophy</a>
+        <a href="tasting.html" class="mobile-link">Tasting Preview</a>
+        <a href="experience.html" class="mobile-link">Experience</a>
+        <a href="reserve.html" class="mobile-link">First Table</a>
+      </nav>
+      <div class="mobile-footer">
+        <p>Curated by @blushbypoonamchandrakar</p>
+        <a href="https://instagram.com/curry.karigari" target="_blank" rel="noopener noreferrer">@curry.karigari</a>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero" id="hero">
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1773419808002-bab9e1f840a0?auto=format&fit=crop&w=1800&q=85" alt="Curry Karigari luxury copper handi feast" class="hero-img" id="heroImg" />
+        <div class="hero-overlay"></div>
+        <div class="hero-vignette"></div>
+      </div>
+
+      <div class="hero-content">
+        <div class="hero-eyebrow reveal-up">
+          <span class="line-ornament"></span>
+          <span>THE ART OF PREMIUM NON-VEG CURRIES</span>
+          <span class="line-ornament"></span>
+        </div>
+
+        <h1 class="hero-title reveal-up delay-1">
+          Slow Fire.<br />
+          <em>Rich Curries.</em>
+        </h1>
+
+        <p class="hero-subtitle reveal-up delay-2">
+          A new fine-dining destination for slow-cooked non-veg curries,
+          freshly roasted spices, and charcoal-grilled classics.
+        </p>
+
+        <div class="hero-cta-group reveal-up delay-3">
+          <a href="reserve.html" class="btn btn-gold">
+            <span>Reserve First-Table Access</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M5 12h14M13 5l7 7-7 7"/>
+            </svg>
+          </a>
+          <a href="tasting.html" class="btn btn-ghost">Explore Concept Preview</a>
+        </div>
+      </div>
+
+      <div class="hero-scroll-hint">
+        <span>Scroll to Discover</span>
+        <div class="scroll-track">
+          <div class="scroll-thumb"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INFINITE CRAFT MARQUEE -->
+    <div class="marquee-band" aria-hidden="true">
+      <div class="marquee-track">
+        <span>24-HOUR SLOW SIMMER</span>
+        <span class="diamond">◆</span>
+        <span>HAND-GROUND WHOLE SPICES</span>
+        <span class="diamond">◆</span>
+        <span>COPPER HANDI DUM</span>
+        <span class="diamond">◆</span>
+        <span>CHARCOAL TANDOOR</span>
+        <span class="diamond">◆</span>
+        <span>OPENING SOON</span>
+        <span class="diamond">◆</span>
+        <span>24-HOUR SLOW SIMMER</span>
+        <span class="diamond">◆</span>
+        <span>HAND-GROUND WHOLE SPICES</span>
+        <span class="diamond">◆</span>
+        <span>COPPER HANDI DUM</span>
+        <span class="diamond">◆</span>
+        <span>CHARCOAL TANDOOR</span>
+        <span class="diamond">◆</span>
+        <span>OPENING SOON</span>
+        <span class="diamond">◆</span>
+      </div>
+    </div>
+
+    <!-- PHILOSOPHY SNAPSHOT (Warm Ivory Contrast — Black Logo Variant) -->
+    <section class="philosophy section-light">
+      <div class="container">
+        <div class="philosophy-grid">
+          <div class="philosophy-brand-col reveal-up">
+            <div class="crest-frame-light">
+              <img src="Curry Karigari Premium Curry Logo black.png" alt="Curry Karigari Black Emblem" class="black-emblem" />
+            </div>
+            <div class="curator-badge">
+              <span class="curator-label">A Culinary Vision By</span>
+              <span class="curator-handle">@blushbypoonamchandrakar</span>
+            </div>
+          </div>
+
+          <div class="philosophy-copy-col">
+            <span class="section-eyebrow-dark reveal-up">01 / OUR STORY</span>
+            <h2 class="section-title-dark reveal-up delay-1">
+              Great food<br />
+              <em>takes time.</em>
+            </h2>
+            <p class="lead-para-dark reveal-up delay-2">
+              We roast and grind our spices fresh every day, then slow-cook every curry in traditional copper handis until the flavors come together naturally. No shortcuts, just pure taste.
+            </p>
+            <div class="philosophy-metrics reveal-up delay-3" style="margin-bottom: 2rem;">
+              <div class="metric-item">
+                <span class="metric-num">Slow</span>
+                <span class="metric-label">Cooked in Copper Handis</span>
+              </div>
+              <div class="metric-item">
+                <span class="metric-num">Fresh</span>
+                <span class="metric-label">Daily Roasted Spices</span>
+              </div>
+              <div class="metric-item">
+                <span class="metric-num">Live</span>
+                <span class="metric-label">Charcoal Tandoor Grill</span>
+              </div>
+            </div>
+            <a href="philosophy.html" class="btn btn-gold reveal-up delay-3">
+              <span>Read Our Full Story</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M5 12h14M13 5l7 7-7 7"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MULTI-PAGE EDITORIAL GATEWAY -->
+    <section class="section-dark">
+      <div class="container">
+        <div class="section-header-center">
+          <span class="section-eyebrow reveal-up">02 / EXPLORE</span>
+          <h2 class="section-title reveal-up delay-1">
+            Inside <em>Curry Karigari</em>
+          </h2>
+          <p class="section-desc reveal-up delay-2">
+            Take a quick look at what we're building before our doors open.
+          </p>
+        </div>
+
+        <div class="gateway-grid">
+          <a href="tasting.html" class="gateway-card reveal-up">
+            <div class="gateway-img">
+              <img src="https://images.unsplash.com/photo-1742599361498-79824d24e355?auto=format&fit=crop&w=1000&q=85" alt="Concept Tasting Preview" loading="lazy" />
+            </div>
+            <div class="gateway-body">
+              <span class="gateway-kicker">01 • PREVIEW MENU</span>
+              <h3>Signature Dishes</h3>
+              <p>A sneak peek at our slow-cooked curries, charcoal kebabs, and fresh tandoori breads.</p>
+              <span class="gateway-link">See Preview →</span>
+            </div>
+          </a>
+
+          <a href="philosophy.html" class="gateway-card reveal-up delay-1">
+            <div class="gateway-img">
+              <img src="https://images.unsplash.com/photo-1630409346824-4f0e7b080087?auto=format&fit=crop&w=1000&q=85" alt="Our Kitchen Craft" loading="lazy" />
+            </div>
+            <div class="gateway-body">
+              <span class="gateway-kicker">02 • OUR PROCESS</span>
+              <h3>How We Cook</h3>
+              <p>Freshly ground spices, slow copper-pot cooking, and live charcoal fire in four simple steps.</p>
+              <span class="gateway-link">Read Our Story →</span>
+            </div>
+          </a>
+
+          <a href="experience.html" class="gateway-card reveal-up delay-2">
+            <div class="gateway-img">
+              <img src="https://images.unsplash.com/photo-1763951718950-c536b1295213?auto=format&fit=crop&w=1000&q=85" alt="The Dining Room Experience" loading="lazy" />
+            </div>
+            <div class="gateway-body">
+              <span class="gateway-kicker">03 • DINING &amp; BRAND</span>
+              <h3>The Dining Experience</h3>
+              <p>Warm candlelit seating, private dining tables, and our signature brand identity.</p>
+              <span class="gateway-link">Step Inside →</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FIRST TABLE CTA BANNER -->
+    <section class="cta-banner">
+      <div class="container">
+        <span class="section-eyebrow reveal-up">OPENING VERY SOON</span>
+        <h2 class="reveal-up delay-1">Be Among the First <em>At Our Table.</em></h2>
+        <p class="reveal-up delay-2">
+          Join the private Founding Guest List for priority opening-week reservations and an instant digital VIP pass.
+        </p>
+        <div class="hero-cta-group reveal-up delay-3">
+          <a href="reserve.html" class="btn btn-gold">Request Founding Guest Pass</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <img src="Curry Karigari Premium Logo white.png" alt="Curry Karigari" class="footer-logo" />
+          <p class="footer-tagline">The Art of Premium Non-Veg Curries</p>
+        </div>
+
+        <div class="footer-columns">
+          <div class="footer-col">
+            <h4>Explore</h4>
+            <a href="index.html">Home</a>
+            <a href="philosophy.html">Philosophy</a>
+            <a href="tasting.html">Tasting Preview</a>
+            <a href="experience.html">The Experience</a>
+            <a href="reserve.html">First Table</a>
+          </div>
+          <div class="footer-col">
+            <h4>Connect</h4>
+            <a href="https://instagram.com/curry.karigari" target="_blank" rel="noopener noreferrer">Instagram @curry.karigari</a>
+            <a href="https://instagram.com/blushbypoonamchandrakar" target="_blank" rel="noopener noreferrer">By @blushbypoonamchandrakar</a>
+            <span class="footer-muted">Opening Soon • Concept Showcase</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Curry Karigari®. All Rights Reserved.</p>
+        <p class="footer-note">Crafted with Slow Fire &amp; Artisanal Precision</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tasting Preview — Curry Karigari®</title>
+  <meta name="description" content="Explore the Curry Karigari concept tasting preview: signature non-veg curries, charcoal kebabs, and artisanal breads." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo" aria-label="Curry Karigari Home">
+        <img src="Curry Karigari Premium Logo white.png" alt="Curry Karigari" />
+      </a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="philosophy.html" class="nav-link">Philosophy</a>
+        <a href="tasting.html" class="nav-link active">Tasting Preview</a>
+        <a href="experience.html" class="nav-link">Experience</a>
+        <a href="reserve.html" class="nav-link">First Table</a>
+      </nav>
+      <div class="nav-actions">
+        <span class="status-pill"><span class="pulse-dot"></span>Opening Soon</span>
+        <a href="reserve.html" class="btn btn-gold-outline">Join VIP List</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer-inner">
+      <img src="Curry Karigari Premium Logo white.png" alt="Curry Karigari" class="mobile-logo" />
+      <nav class="mobile-links">
+        <a href="index.html" class="mobile-link">Home</a>
+        <a href="philosophy.html" class="mobile-link">Philosophy</a>
+        <a href="tasting.html" class="mobile-link">Tasting Preview</a>
+        <a href="experience.html" class="mobile-link">Experience</a>
+        <a href="reserve.html" class="mobile-link">First Table</a>
+      </nav>
+      <div class="mobile-footer">
+        <p>Curated by @blushbypoonamchandrakar</p>
+        <a href="https://instagram.com/curry.karigari" target="_blank" rel="noopener noreferrer">@curry.karigari</a>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container page-hero-inner">
+        <div class="breadcrumb reveal-up">
+          <a href="index.html">Home</a>
+          <span class="sep">◆</span>
+          <span>Concept Tasting Preview</span>
+        </div>
+        <h1 class="page-hero-title reveal-up delay-1">
+          A Sneak Peek <em>At Our Menu.</em>
+        </h1>
+        <p class="page-hero-desc reveal-up delay-2">
+          Our final menu is still being finalized. Here is a preview of the signature curries, kebabs, and breads we are preparing for launch.
+        </p>
+      </div>
+    </section>
+
+    <section class="tasting section-dark-elevated">
+      <div class="container">
+        <div class="tasting-header">
+          <div>
+            <span class="section-eyebrow reveal-up">TEST KITCHEN CURATION</span>
+            <h2 class="section-title reveal-up delay-1">
+              Signature <em>Concept Creations</em>
+            </h2>
+          </div>
+          <div class="tasting-note-pill reveal-up delay-2">
+            <span class="sparkle">✦</span>
+            <span>Demo Showcase — Final Menu Unveiling at Launch</span>
+          </div>
+        </div>
+
+        <div class="tasting-filters reveal-up delay-2" role="tablist" aria-label="Tasting categories">
+          <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All Creations</button>
+          <button class="filter-btn" data-filter="curries" role="tab" aria-selected="false">Royal Curries</button>
+          <button class="filter-btn" data-filter="tandoor" role="tab" aria-selected="false">Charcoal &amp; Kebabs</button>
+          <button class="filter-btn" data-filter="breads" role="tab" aria-selected="false">Breads &amp; Dum</button>
+        </div>
+
+        <div class="dish-grid" id="dishGrid">
+          <!-- Dish 1 -->
+          <article class="dish-card reveal-up" data-category="curries" data-dish="nihari">
+            <div class="dish-image-wrap">
+              <img src="https://images.unsplash.com/photo-1630409346824-4f0e7b080087?auto=format&fit=crop&w=1200&q=85" alt="Royal Mutton Nihari" loading="lazy" />
+              <div class="dish-badge">Signature</div>
+            </div>
+            <div class="dish-body">
+              <div class="dish-meta"><span>Slow-Cooked Mutton</span><span>Rich Gravy</span></div>
+              <h3 class="dish-name">Royal Mutton Nihari</h3>
+              <p class="dish-desc">Tender, fall-off-the-bone lamb shanks slow-cooked overnight in a smooth, aromatic saffron gravy.</p>
+              <button class="dish-inspect-btn" data-open-dish="nihari">
+                <span>View Details</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- Dish 2 -->
+          <article class="dish-card reveal-up delay-1" data-category="curries" data-dish="makhani">
+            <div class="dish-image-wrap">
+              <img src="https://images.unsplash.com/photo-1742599361498-79824d24e355?auto=format&fit=crop&w=1200&q=85" alt="Smoked Butter Chicken" loading="lazy" />
+              <div class="dish-badge">House Classic</div>
+            </div>
+            <div class="dish-body">
+              <div class="dish-meta"><span>Tandoori Chicken</span><span>Creamy Tomato</span></div>
+              <h3 class="dish-name">Smoked Butter Chicken</h3>
+              <p class="dish-desc">Char-grilled chicken simmered in a velvety tomato butter gravy with a hint of roasted fenugreek.</p>
+              <button class="dish-inspect-btn" data-open-dish="makhani">
+                <span>View Details</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- Dish 3 -->
+          <article class="dish-card reveal-up delay-2" data-category="tandoor" data-dish="kebab">
+            <div class="dish-image-wrap">
+              <img src="https://images.unsplash.com/photo-1763951718950-c536b1295213?auto=format&fit=crop&w=1200&q=85" alt="Charcoal Lamb Chops & Kebabs" loading="lazy" />
+              <div class="dish-badge">Live Grill</div>
+            </div>
+            <div class="dish-body">
+              <div class="dish-meta"><span>Charcoal Grilled</span><span>Smoky</span></div>
+              <h3 class="dish-name">Lamb Chops &amp; Kebabs</h3>
+              <p class="dish-desc">Juicy marinated lamb chops and melt-in-mouth kebabs grilled over live charcoal with fresh mint chutney.</p>
+              <button class="dish-inspect-btn" data-open-dish="kebab">
+                <span>View Details</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- Dish 4 -->
+          <article class="dish-card reveal-up" data-category="curries" data-dish="rogan">
+            <div class="dish-image-wrap">
+              <img src="https://images.unsplash.com/photo-1773419808002-bab9e1f840a0?auto=format&fit=crop&w=1200&q=85" alt="Kashmiri Mutton Rogan Josh" loading="lazy" />
+              <div class="dish-badge">Heritage</div>
+            </div>
+            <div class="dish-body">
+              <div class="dish-meta"><span>Tender Mutton</span><span>Kashmiri Spices</span></div>
+              <h3 class="dish-name">Mutton Rogan Josh</h3>
+              <p class="dish-desc">Classic slow-cooked mutton in a rich, fragrant Kashmiri spice gravy — warm, balanced, and comforting.</p>
+              <button class="dish-inspect-btn" data-open-dish="rogan">
+                <span>View Details</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- Dish 5 -->
+          <article class="dish-card reveal-up delay-1" data-category="breads" data-dish="naan">
+            <div class="dish-image-wrap">
+              <img src="https://images.unsplash.com/photo-1794336515860-c3584f85ded7?auto=format&fit=crop&w=1200&q=85" alt="Garlic Butter Naan" loading="lazy" />
+              <div class="dish-badge">Fresh Tandoor</div>
+            </div>
+            <div class="dish-body">
+              <div class="dish-meta"><span>Clay Oven</span><span>Desi Ghee</span></div>
+              <h3 class="dish-name">Garlic Butter Naan</h3>
+              <p class="dish-desc">Crisp outside, soft inside — fresh tandoor-baked naan brushed with roasted garlic and melted butter.</p>
+              <button class="dish-inspect-btn" data-open-dish="naan">
+                <span>View Details</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- Dish 6 -->
+          <article class="dish-card reveal-up delay-2" data-category="breads" data-dish="dum">
+            <div class="dish-image-wrap">
+              <img src="https://images.unsplash.com/photo-1630409346824-4f0e7b080087?auto=format&fit=crop&w=1200&q=85" alt="Lucknowi Mutton Biryani" loading="lazy" />
+              <div class="dish-badge">Dum Cooked</div>
+            </div>
+            <div class="dish-body">
+              <div class="dish-meta"><span>Aged Basmati</span><span>Saffron</span></div>
+              <h3 class="dish-name">Lucknowi Mutton Biryani</h3>
+              <p class="dish-desc">Fragrant long-grain basmati rice layered with tender mutton, caramelized onions, and saffron.</p>
+              <button class="dish-inspect-btn" data-open-dish="dum">
+                <span>View Details</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-banner">
+      <div class="container">
+        <h2 class="reveal-up">Want First Access When <em>The Menu Drops?</em></h2>
+        <p class="reveal-up delay-1">
+          Join the Founding Guest List to receive the full launch menu and private tasting invitations before public bookings open.
+        </p>
+        <div class="hero-cta-group reveal-up delay-2">
+          <a href="reserve.html" class="btn btn-gold">Join Founding Guest List</a>
+          <a href="experience.html" class="btn btn-ghost">Explore The Dining Room</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <img src="Curry Karigari Premium Logo white.png" alt="Curry Karigari" class="footer-logo" />
+          <p class="footer-tagline">The Art of Premium Non-Veg Curries</p>
+        </div>
+        <div class="footer-columns">
+          <div class="footer-col">
+            <h4>Explore</h4>
+            <a href="index.html">Home</a>
+            <a href="philosophy.html">Philosophy</a>
+            <a href="tasting.html">Tasting Preview</a>
+            <a href="experience.html">The Experience</a>
+            <a href="reserve.html">First Table</a>
+          </div>
+          <div class="footer-col">
+            <h4>Connect</h4>
+            <a href="https://instagram.com/curry.karigari" target="_blank" rel="noopener noreferrer">Instagram @curry.karigari</a>
+            <a href="https://instagram.com/blushbypoonamchandrakar" target="_blank" rel="noopener noreferrer">By @blushbypoonamchandrakar</a>
+            <span class="footer-muted">Opening Soon • Concept Showcase</span>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Curry Karigari®. All Rights Reserved.</p>
+        <p class="footer-note">Crafted with Slow Fire &amp; Artisanal Precision</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Tasting Notes Modal -->
+  <div class="modal-backdrop" id="dishModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-dialog">
+      <button class="modal-close" id="modalClose" aria-label="Close tasting notes">&times;</button>
+      <div class="modal-grid">
+        <div class="modal-img-wrap">
+          <img src="" alt="" id="modalImg" />
+        </div>
+        <div class="modal-content">
+          <span class="modal-eyebrow" id="modalEyebrow">TASTING PREVIEW</span>
+          <h3 id="modalTitle">Dish Title</h3>
+          <p class="modal-desc" id="modalDesc"></p>
+          <div class="modal-notes">
+            <div class="note-row"><span>Spice Profile</span><strong id="modalSpice"></strong></div>
+            <div class="note-row"><span>Cooking Vessel</span><strong id="modalVessel"></strong></div>
+            <div class="note-row"><span>Suggested Pairing</span><strong id="modalPairing"></strong></div>
+          </div>
+          <a href="reserve.html" class="btn btn-gold btn-full" id="modalReserveBtn">Reserve First-Table Tasting</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
